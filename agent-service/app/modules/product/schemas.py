@@ -1,0 +1,19 @@
+import decimal
+
+from pydantic import BaseModel
+
+
+class ProductResponse(BaseModel):
+    """保险产品响应结果"""
+    id: int
+    name: str
+    clause_name: str
+    category: str
+    insurer: str
+    image_url: str
+    description: str
+    min_premium: decimal.Decimal | None
+    max_premium: decimal.Decimal | None
+    target_group: str | None
+    highlights: list[str]
+    status: str
