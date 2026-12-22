@@ -21,3 +21,6 @@ dist/
 .env
 .env.*
 !.env.example
+
+# 本地学习用 notebook，不提交
+agent-service/notebooks/
